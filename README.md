@@ -5,6 +5,7 @@ Run VelociDrone on Linux distributions that are not officially supported.
 Currently tested on: 
 - OpenSUSE
 - Arch
+- Debian
 
 It is likely to work on many others too.  
 If you successfully run VelociDrone on another Linux distro, please [open an issue](https://github.com/jaimeetxebarria/VelociDrone-Linux/issues) so it can be added to the list.
